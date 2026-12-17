@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "officeevals": {
+      "type": "http",
+      "url": "https://officeevals.com/mcp"
+    }
+  }
+}

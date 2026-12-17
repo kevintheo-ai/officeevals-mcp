@@ -1,0 +1,23 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.1.0/plugin.schema.json",
+  "name": "officeevals",
+  "version": "1.0.0",
+  "displayName": "OfficeEvals",
+  "description": "Compare AI models on real office jobs. Only test files and uploads need sign-in or an API key.",
+  "author": {
+    "name": "Kevin Theobald",
+    "url": "https://officeevals.com"
+  },
+  "license": "MIT",
+  "homepage": "https://officeevals.com/docs/mcp",
+  "repository": "https://github.com/kevintheo-ai/officeevals-mcp",
+  "keywords": [
+    "mcp",
+    "ai-models",
+    "benchmarks",
+    "leaderboard",
+    "office"
+  ],
+  "privacyPolicyUrl": "https://officeevals.com/privacy",
+  "termsOfServiceUrl": "https://officeevals.com/terms"
+}

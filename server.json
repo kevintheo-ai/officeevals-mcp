@@ -1,0 +1,24 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.officeevals/mcp",
+  "title": "OfficeEvals",
+  "description": "Compare AI models on real office jobs. Only test files and uploads need sign-in or an API key.",
+  "version": "1.0.0",
+  "websiteUrl": "https://officeevals.com/docs/mcp",
+  "repository": {
+    "url": "https://github.com/kevintheo-ai/officeevals-mcp",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://officeevals.com/favicon.svg",
+      "mimeType": "image/svg+xml"
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://officeevals.com/mcp"
+    }
+  ]
+}
