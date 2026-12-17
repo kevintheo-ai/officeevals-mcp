@@ -1,0 +1,19 @@
+{
+  "name": "officeevals",
+  "displayName": "OfficeEvals",
+  "description": "Compare AI models on real office jobs. Only test files and uploads need sign-in or an API key.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Kevin Theobald",
+    "url": "https://officeevals.com"
+  },
+  "homepage": "https://officeevals.com/docs/mcp",
+  "repository": "https://github.com/kevintheo-ai/officeevals-mcp",
+  "license": "MIT",
+  "keywords": [
+    "officeevals",
+    "office evals",
+    "officeevals leaderboard"
+  ],
+  "logo": "assets/logo.svg"
+}
